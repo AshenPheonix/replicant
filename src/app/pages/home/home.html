@@ -1,0 +1,26 @@
+<section class="home">
+  <div class="card">
+    <div class="title">
+      Replicant
+    </div>
+    <div class="border"></div>
+    <div class="card-content">
+      <section>
+        Replicant is a tool for chatting and talking to your friends and family. Designed to be performant on most systems.
+      </section>
+      <fieldset>
+        <title>Login</title>
+        <button class="signup" (click) ="swapswap()" >Sign up</button>
+        <div class="form-control"><label for="">Username: <input type="text" [(ngModel)]="name" placeholder="Your Username"></label></div>
+        <div class="form-control"><label for="">Password: <input type="password" [(ngModel)]="pass"></label></div>
+        <button class="submit" (click)="submitForm()">Submit</button>
+        <section class="error">
+          {{errorMessage}}
+        </section>
+      </fieldset>
+    </div>
+    <div class="card-footer">
+
+    </div>
+  </div>
+</section>

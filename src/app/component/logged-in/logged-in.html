@@ -1,0 +1,14 @@
+<section class="databar">
+  @if (status.picture.trim().length >  0) {
+    <img ngSrc = {status.picture} alt="profile picture" width="25" height="25" />
+  }@else {
+    <section class="gridview">
+    <span class="circle">
+      <p>
+        {{status.User()?.username.substring(0,2).toUpperCase()}}
+      </p>
+    </span>
+  </section>
+}
+  <div>{{status.User()?.username}}</div>
+</section>
